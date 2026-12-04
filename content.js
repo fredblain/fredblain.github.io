@@ -354,5 +354,5 @@ window.CONTENT = {
       { what: "Code", name: "MIT", url: "LICENSE" }
     ]
   },
-  footerNote: "Last updated October 2026"
+  footerNote: "Last updated December 2026"
 };
